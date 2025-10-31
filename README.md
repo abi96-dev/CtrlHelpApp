@@ -82,3 +82,6 @@ Thank you for using CtrlHelp!
 ![Level up your gaming with CtrlHelp! Perfect for games like Age of Empires, practice your in-game keyboard commands, react faster, strategize better, and conquer your games with ease.](Assets/7.png)
 ![Designed for everyone, including computer users with vision and memory impairments. Its intuitive functionalities can greatly enhance the experience for users who rely on assistive technology, such as screen readers.](Assets/8.png)
 ![CtrlHelp - Unleash Your Keyboard's Potential.](Assets/6.png)
+
+## Hacktoberfest Contribution
+This update improves documentation for better clarity.
